@@ -38,3 +38,6 @@
 
 # Ignore code coverage reports.
 /coverage
+
+# Ignore local Claude Code settings and worktrees.
+/.claude/
